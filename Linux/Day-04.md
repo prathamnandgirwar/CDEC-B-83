@@ -147,7 +147,6 @@ ls -l /home
 | `free -h` | Displays memory (RAM) usage in human-readable format. |
 | `lsusb` | Lists all connected USB devices. |
 | `lscpu` | Displays detailed CPU information. |
-| `dmidecode` | Displays hardware information such as BIOS, RAM, and motherboard details (requires root access). |
 
 ---
 
